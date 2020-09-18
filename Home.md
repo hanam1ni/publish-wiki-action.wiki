@@ -1,1 +1,1 @@
-Welcome to the publish-wiki-action wiki!
+New home publish from code!
